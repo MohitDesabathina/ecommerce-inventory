@@ -44,4 +44,25 @@ final class InventoryTest extends TestCase
         self::assertSame(array_map($keys,$this->store->stock()),array_map($keys,$rows));
     }
 
+    public function testRepeatedPartialSettlementsAndRetries(): void
+    {
+        $request=['request'=>'unit-hold','sku'=>'BT-03','warehouse'=>'EAST','quantity'=>23];
+        $this->store->reserve($request);
+        $onHand=23;
+        for ($i=1;$i<=23;$i++) {
+            $kind=$i%2 ? 'ship' : 'release';
+            $command=['request'=>"unit-action-$i",'reservation'=>'unit-hold','quantity'=>1];
+            $result=$this->store->execute($kind,$command);
+            if ($kind==='ship') $onHand--;
+            self::assertSame(23-$i,$result['remaining']);
+            self::assertSame($onHand,$result['on_hand']);
+            self::assertSame($onHand-(23-$i),$result['available']);
+            $reopened=new Inventory($this->path);
+            self::assertSame(['created'=>false]+$result,$reopened->execute($kind,$command));
+            self::assertSame([],$reopened->reconcile());
+        }
+        self::assertSame([],$this->store->holds());
+        self::assertSame(0,$this->store->reserve($request)['available']);
+    }
+
 }
