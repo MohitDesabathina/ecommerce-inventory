@@ -65,4 +65,13 @@ final class InventoryTest extends TestCase
         self::assertSame(0,$this->store->reserve($request)['available']);
     }
 
+    public function testRuntimeRequiresExplicitParseDestination(): void
+    {
+        self::assertSame(2,(new ReflectionFunction('parse_str'))->getNumberOfRequiredParameters());
+        foreach (['src','public'] as $folder) {
+            foreach (glob($folder.'/*.php') as $file) {
+                self::assertDoesNotMatchRegularExpression('/\bparse_str\s*\(/i',file_get_contents($file));
+            }
+        }
+    }
 }
