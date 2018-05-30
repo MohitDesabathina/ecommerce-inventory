@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stockroom · Inventory</title><link rel="stylesheet" href="/style.css">
+<header><strong>▦ &nbsp; Stockroom</strong><span>Local inventory &nbsp; / &nbsp; Synthetic catalogue</span></header>
+<main>
+<h1>Warehouse stock</h1>
+<p>Track on-hand stock and outstanding commitments across warehouses.</p>
+<nav aria-label="Inventory views">
+<button data-view="stock" aria-pressed="true">Stock</button>
+<button data-view="reservations" aria-pressed="false">Reservations</button>
+<button data-view="orders" aria-pressed="false">Purchase orders</button>
+</nav>
+<form id="lookup"><label for="query">SKU or barcode</label>
+<div><input id="query" autocomplete="off" placeholder="FL-01 or 00003102"><button>Find stock</button>
+<button type="reset" class="reset">Show all</button>
+<label><input type="checkbox" id="low"> Low stock only</label></div></form>
+<div role="status" tabindex="-1" id="message">Loading inventory…</div>
+<div id="stock">
+<div id="pages" hidden><button id="prev" class="reset">Previous</button> <span id="current"></span> <button id="next" class="reset">Next</button></div>
+<section aria-label="Stock by location" tabindex="0"><table>
+<thead><tr><th>Product</th><th>Location</th><th>On hand</th><th>Reserved</th><th>Available</th><th>Units and action</th></tr></thead>
+<tbody></tbody></table></section>
+</div>
+<div hidden id="reservations">
+<section tabindex="0" aria-label="Open reservations"><table>
+<thead><tr><th>Reference</th><th>SKU</th><th>Location</th><th>Original</th><th>Remaining</th><th>Units and action</th></tr></thead>
+<tbody></tbody></table></section></div>
+<div hidden id="orders">
+<form id="purchase"><h2>New purchase order</h2>
+<label>Deliver to <select name="warehouse"></select></label>
+<p>Suggested units bring available stock one above its low threshold after open orders arrive.
+Review quantities and delivery dates with your supplier. Existing positive quantities stay unchanged.</p>
+<button id="suggest" type="button" class="reset" hidden>Fill shortages</button>
+<div id="lines"></div>
+<button>Create order</button></form>
+<h2>Awaiting delivery</h2>
+<section tabindex="0" aria-label="Open purchase lines"><table>
+<thead><tr><th>Order</th><th>SKU</th><th>Location</th><th>Ordered</th><th>Received</th><th>Units arriving</th></tr></thead>
+<tbody></tbody></table></section></div>
+</main><script src="/app.js"></script></html>
