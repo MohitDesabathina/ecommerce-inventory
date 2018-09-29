@@ -1,0 +1,28 @@
+[
+  {
+    "utc": "2026-12-30T02:52:05.6790537Z",
+    "cpe": "cpe:2.3:a:php:php:8.4.29:*:*:*:*:*:*:*",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?cpeName=cpe%3A2.3%3Aa%3Aphp%3Aphp%3A8.4.29%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A&isVulnerable",
+    "status": 200,
+    "total": 1,
+    "matches": [
+      "CVE-2007-3205"
+    ]
+  },
+  {
+    "utc": "2026-12-30T02:52:13.1423662Z",
+    "cpe": "cpe:2.3:a:sqlite:sqlite:3.54.1:*:*:*:*:*:*:*",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?cpeName=cpe%3A2.3%3Aa%3Asqlite%3Asqlite%3A3.54.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A&isVulnerable",
+    "status": 200,
+    "total": 0,
+    "matches": []
+  },
+  {
+    "utc": "2026-12-30T02:52:20.418462Z",
+    "cpe": "cpe:2.3:a:oracle:mysql:8.4.13:*:*:*:*:*:*:*",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?cpeName=cpe%3A2.3%3Aa%3Aoracle%3Amysql%3A8.4.13%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A&isVulnerable",
+    "status": 200,
+    "total": 0,
+    "matches": []
+  }
+]

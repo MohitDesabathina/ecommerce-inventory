@@ -1,0 +1,186 @@
+{
+  "queries": [
+    {
+      "version": "13.5.7",
+      "package": {
+        "name": "phpunit/phpunit",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "5.10.0",
+      "package": {
+        "name": "nikic/php-parser",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "2.0.4",
+      "package": {
+        "name": "phar-io/manifest",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "3.2.1",
+      "package": {
+        "name": "phar-io/version",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "14.7.3",
+      "package": {
+        "name": "phpunit/php-code-coverage",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "7.0.2",
+      "package": {
+        "name": "phpunit/php-file-iterator",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "7.0.0",
+      "package": {
+        "name": "phpunit/php-invoker",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "6.0.1",
+      "package": {
+        "name": "phpunit/php-text-template",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "9.0.0",
+      "package": {
+        "name": "phpunit/php-timer",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "5.0.1",
+      "package": {
+        "name": "sebastian/cli-parser",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "8.4.1",
+      "package": {
+        "name": "sebastian/comparator",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "6.0.1",
+      "package": {
+        "name": "sebastian/complexity",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "9.0.2",
+      "package": {
+        "name": "sebastian/diff",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "9.3.3",
+      "package": {
+        "name": "sebastian/environment",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "8.2.1",
+      "package": {
+        "name": "sebastian/exporter",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "package": {
+        "name": "sebastian/file-filter",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "package": {
+        "name": "sebastian/git-state",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "9.0.3",
+      "package": {
+        "name": "sebastian/global-state",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "5.0.2",
+      "package": {
+        "name": "sebastian/lines-of-code",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "8.1.0",
+      "package": {
+        "name": "sebastian/object-enumerator",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "6.1.0",
+      "package": {
+        "name": "sebastian/object-reflector",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "8.0.1",
+      "package": {
+        "name": "sebastian/recursion-context",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "7.0.2",
+      "package": {
+        "name": "sebastian/type",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "7.1.0",
+      "package": {
+        "name": "sebastian/version",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "package": {
+        "name": "sebastian/version-requirement",
+        "ecosystem": "Packagist"
+      }
+    },
+    {
+      "version": "1.0.6",
+      "package": {
+        "name": "staabm/side-effects-detector",
+        "ecosystem": "Packagist"
+      }
+    }
+  ]
+}
