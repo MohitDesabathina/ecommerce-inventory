@@ -1,6 +1,6 @@
 # E-commerce Inventory
 
-2018 is a portfolio period. Implementation began 29 December 2026. Scope follows row 03. Local single-operator demo with concurrent requests and seeded synthetic product, warehouse and order IDs. No real customers, payments, external identity, cloud or vendor integrations.
+Local single-operator demo with concurrent requests and seeded synthetic product, warehouse and order IDs. No real customers, payments, external identity, cloud or vendor integrations.
 
 ## Acceptance contract
 
