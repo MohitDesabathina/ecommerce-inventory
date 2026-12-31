@@ -6,7 +6,7 @@ Track what a warehouse can sell now and what it expects to receive. The PHP appl
 
 [Regression test](https://github.com/MohitDesabathina/ecommerce-inventory/blob/d7b039e3b1998823ebee8d0527d3d7376af2736e/tests/InventoryTest.php#L47) · Follow repeated partial settlements and retries against the same inventory records.
 
-> **Project history.** Published on GitHub in December 2026. The commit history includes reconstructed milestones. [Development notes](STATUS.md) explain the dates and the scope of the tests.
+> **Project history.** The [original specification](https://github.com/MohitDesabathina/ecommerce-inventory/blob/94a0e8dd44c7b6a6dadcff479bb265121a7a980b/SPEC.md#L3) assigns this demo to 2018 and records December 29, 2026 as the start of implementation. Commit dates include reconstructed milestones. Published on GitHub in December 2026. [Development notes](STATUS.md) explain the dates and the scope of the tests.
 
 Stock shows outstanding inbound units by SKU and warehouse. Projected units equal on hand minus
 reservations plus open purchase quantities less receipts. Only current available stock can be reserved.
