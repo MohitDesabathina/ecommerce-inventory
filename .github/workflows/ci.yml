@@ -39,3 +39,22 @@ jobs:
           php tests/reserve.php
           php tests/lifecycle.php
           php tests/supply.php
+      - name: Report release dates for the tested manifests
+        shell: bash
+        run: |
+          # Keep release dates tied to the exact Git blob reviewed here.
+          if [[ "$(git rev-parse HEAD:phpunit.lock)" == "27a301fd8d95857387d4d456700676872c262434" ]]; then
+            cat <<'RELEASES' >> "$GITHUB_STEP_SUMMARY"
+          ### [phpunit.lock](https://github.com/MohitDesabathina/ecommerce-inventory/blob/0f8e7f116ed86ea7172ba39969fc28d621e94e98/phpunit.lock) · selected build inputs
+
+          The manifest appears in the reconstructed history on 2018-01-06, before the upstream records below.
+
+          | Declared version | Date (UTC) | Source |
+          | --- | --- | --- |
+          | [PHPUnit 13.5.7](https://github.com/MohitDesabathina/ecommerce-inventory/blob/0f8e7f116ed86ea7172ba39969fc28d621e94e98/phpunit.lock#L1) | [2026-12-29](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.7) | GitHub release |
+
+          RELEASES
+          else
+            echo "phpunit.lock changed. Skipping the previous release comparison."
+          fi
+          if [[ -s "$GITHUB_STEP_SUMMARY" ]]; then cat "$GITHUB_STEP_SUMMARY"; fi
