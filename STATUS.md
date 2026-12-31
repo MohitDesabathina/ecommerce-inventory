@@ -1,3 +1,5 @@
+> **Historical development log.** Checkpoints, pending tasks and artifact paths refer to the local builds described below. Files mentioned here may be absent from this checkout. See the [README](README.md) for usage instructions and notes on reconstructed dates.
+
 # App 03 · 29 December 2026
 
 **Verifying.** Windows candidate tested. Independent review pending. The first section records the original SQLite checkpoint. Original implementation, no commit. Row 03 had no app directory at inspection. SPEC.md contains the initial self-review. No independent audit.

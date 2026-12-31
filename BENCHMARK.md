@@ -12,3 +12,5 @@ Windows 11 Pro 10.0.26300, i5-12500T (6 cores, 12 threads), 16,451,064 KiB visib
 | Open store and first page | 50 | 63.018 | 70.151 | 78.250 | <3000 | 0 |
 
 This run uses the shared transaction code. The [earlier baseline](docs/benchmark-windows.json) predates it. Warm OS cache, one process, one client. Startup includes SQLite quick_check. PHP process launch, HTTP, browser rendering, contention and MySQL are outside these measurements.
+
+The committed JSON is a snapshot. A new run writes `.runtime/bench-*/results.json` in a separate directory.
