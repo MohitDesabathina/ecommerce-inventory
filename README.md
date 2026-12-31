@@ -2,7 +2,11 @@
 
 Track what a warehouse can sell now and what it expects to receive. The PHP application separates reservations from physical stock and reconciles movement history against current balances.
 
-[Implementation](src/Movements.php) · [Tests](tests/InventoryTest.php) · [Specification](SPEC.md) · [Screenshot](docs/filtered-light.png)
+[Implementation](src/Movements.php) · [Tests](tests/InventoryTest.php) · [Specification](SPEC.md) · [Screenshot](docs/filtered-light.png) · [CI runs](https://github.com/MohitDesabathina/ecommerce-inventory/actions/workflows/ci.yml)
+
+[Regression test](https://github.com/MohitDesabathina/ecommerce-inventory/blob/d7b039e3b1998823ebee8d0527d3d7376af2736e/tests/InventoryTest.php#L47) · Follow repeated partial settlements and retries against the same inventory records.
+
+> **Project history.** Published on GitHub in December 2026. The commit history includes reconstructed milestones. [Development notes](STATUS.md) explain the dates and the scope of the tests.
 
 Stock shows outstanding inbound units by SKU and warehouse. Projected units equal on hand minus
 reservations plus open purchase quantities less receipts. Only current available stock can be reserved.
@@ -50,7 +54,3 @@ GET /api/v1/stock?q=FL-01 returns balances for the exact SKU or barcode. Add pag
 ```
 
 Send the identical command and ID to retry. The first accepted call returns 201. A replay returns 200 with the original balance. A conflicting ID or unavailable quantity returns 409. The database write lock covers duplicate detection, conditional allocation and event insert. This verifies SQLite writer serialization only.
-
-## Project history
-
-Some Git dates represent reconstructed portfolio milestones and may differ from actual development dates. [Development notes](STATUS.md) record local checks and limitations.
